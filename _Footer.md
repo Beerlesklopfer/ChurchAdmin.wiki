@@ -1,0 +1,1 @@
+Dieses Wiki wird automatisch aus `README.md`, `demo/README.md` und `docs/` erzeugt. Änderungen bitte als Pull Request im [Repository](https://github.com/Beerlesklopfer/ChurchAdmin), nicht hier im Wiki.
